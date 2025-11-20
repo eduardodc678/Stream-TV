@@ -1,0 +1,67 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Las Estrellas" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/cf0b09469b863ba943590967bc25b9ed.webp" group-title="Familiar",LAS ESTRELLAS
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-name="Azteca 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_de_Azteca_7_2024.png" group-title="Familiar",Azteca 7
+https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
+#EXTINF:-1 tvg-name="Azteca 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_de_Azteca_7_2024.png" group-title="Familiar",Azteca 7 HD
+https://dai.google.com/linear/hls/event/YHoOj51dSKCvBQOBG2OvLQ/master.m3u8
+#EXTINF:-1 tvg-name="Azteca 1" tvg-logo="https://onlinetv.planetfools.com/imagenes/azteca-13-en-vivo.jpg" group-title="Familiar",Azteca UNO
+https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
+#EXTINF:-1 tvg-name="Canal 5" tvg-logo="https://onlinetv.planetfools.com/imagenes/canal5.jpg" group-title="Familiar",Canal 5
+http://104.238.205.28:8989/278329_.m3u8
+#EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://img.favpng.com/19/22/3/telemundo-nbcuniversal-logo-television-kvea-png-favpng-rTcGk6qssDVAnRSpU8GJzfZXL_t.jpg" group-title="Familiar",Telemundo
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#EXTINF:-1 tvg-name="Imagen Televisión" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Imagen_Televisi%C3%B3n_2016.png/250px-Logo_Imagen_Televisi%C3%B3n_2016.png" group-title="Familiar",Imagen Televisión
+https://live.eu-north-1b.cf.dmcdn.net/sec2(aNB4zW5_jQkT0mYJSal64Glw-UXvAGkFIXpDIdojSz4HTy8YtSP7WllEVoJ2cd8vg-qBFBB91gdYuD7K-pt1AGyY1fJJzeOkcqArmEOZJDjZHsl0NuJrHI6QOSMqUEqW)/dm/3/x96n7we/s/live-720.m3u8
+#EXTINF:-1 tvg-name="TeleYucatán" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe5hbiDv3vf0fgqFVTeTfxIWU7QEf_K_1WdA&s" group-title="Familiar",TeleYucatán
+https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/chunklist_w2058182947.m3u8
+#EXTINF:-1 tvg-name="SIPSE TV Mérida" tvg-logo="https://i.imgur.com/123P7dV.png" group-title="Familiar",SIPSE TV Mérida
+https://webprod.sipse.com.mx:8080/show/merida.m3u8
+#EXTINF:-1 tvg-name="SIPSE TV Cancún" tvg-logo="https://i.imgur.com/uiTgClU.png" group-title="Familiar",SIPSE TV Cancún
+https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
+#EXTINF:-1 tvg-name="Galavisión" tvg-logo="https://images.seeklogo.com/logo-png/30/2/galavision-logo-png_seeklogo-302173.png" group-title="Familiar",Galavisión
+http://104.238.205.28:8989/278705_.m3u8
+#EXTINF:-1 tvg-name="Estrella TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/797afb946844e86cc238667ddfc07b81.webp" group-title="Familiar",Estrella TV
+https://estrellatv-plex.amagi.tv/playlistR432p.m3u8
+#EXTINF:-1 tvg-name="Estrella TV Juegos" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/11be3ddab9679c9b12e7ebff129ae37e.webp" group-title="Familiar",Estrella TV Juegos
+https://amg00567-estrellamedia-estrellagames-estrellamedia-zy1f4.amagi.tv/ts-us-e2-n1/playlist/amg00567-estrellamedia-estrellagames-estrellamedia/cb573d167a6c628684c83d65cef24382967b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a9744cc59e0a957f39e8fc8b307b24455a9c5a43e6a64ed6abb64244dc6ebfb102488b2f57f38a479fd64dbbd68546cd46d420ec159cc4f0968211d1d08c30fc04b63151007425c1d928a1f037c6b230d7b4fd0b4a65321783809bf74239f43f293ecbdebb71e16271b4e4168e7523b340b94281228368ab73c7ab2ef2ead35725308cbc4d1d30ff8045d98ba90063f7afca02a3ad52719ce41d7b46865ed92c3f3191fac42e23a27f8b9b2c9fbd6511398fc40bcbddfab4e6be89458b368ae9c0d86c1200335f42b154accc398069c52efc8753004c5d48a8ad50c6add04a7f371cd1ce0d82535392f3bfaef3427bc669105fa847dc580e6385744f74f722f49f733ddd7444d57b6db50875b343fab93efce88eb65175e6888767fb68a0e45e80b852e73d720970c69846684c4279dff9754d6129b122cae78ab027475096b8a797ed5a3b1536045d0a9f908e5d928dd2260e19c7475c0e51141093449b29e809470421de0d91cb2d71960d3522f6ad5c0c033f76a93b711d7eac32eb452fe29b34d6719cc4aebd9d2268/193/768x432_1478400/index.m3u8
+#EXTINF:-1 tvg-name="RCN" tvg-logo="https://images.seeklogo.com/logo-png/2/1/canal-rcn-logo-png_seeklogo-25571.png" group-title="Familiar",RCN TV
+https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Teleclásica" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8d518c7a8b190f28137df6e531fe842e.webp" group-title="Peliculas",Teleclásica
+https://live20.bozztv.com/akamaissh101/ssh101/teleclasik/chunks.m3u8
+#EXTINF:-1 tvg-name="Sony chanel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/120px-Sony_Channel_Logo.png" group-title="Peliculas",Sony Channel
+https://fl1.moveonjoy.com/Sony_Movie_Channel/index.m3u8
+#EXTINF:-1 tvg-name="ADN" tvg-logo="https://yt3.googleusercontent.com/-GdmThVE45ey6KgOpeG8i83vdDu8SL0Ozn91rhdTiJhM_i05fvudr4xfH2Z8YuY48VTWM0LI5Q=s900-c-k-c0x00ffffff-no-rj" group-title="Noticias",ADN Noticias
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 tvg-name="C4 ALERTA" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d882d64619d956bcda038b9406ea7503.webp" group-title="Noticias",C4 ALERTA
+https://stream.ads.ottera.tv/cl/251120d4f5s6pmjrdq82dpg040/854x480_1355200_2_f.m3u8
+#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/516001586a67c153b07968b5f5de3bab.webp" group-title="Infantil",Disney Channel
+http://201.230.121.186:8000/play/a0fb/index.m3u8
+#EXTINF:-1 tvg-name="Pelis Channel" tvg-logo="https://e7.pngegg.com/pngimages/314/157/png-clipart-logo-clapperboard-product-design-marketing-movie-tape-text-service.png" group-title="Peliculas",Pelis Channel
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb2f47c133270007327375/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f24-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=8f7b47b7-a2d8-4c61-847a-02818046001b
+#EXTINF:-1 tvg-name="FreeTV Clásico" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/51e560600b65af19f305f491df5d04ac.webp" group-title="Peliculas",FreeTV Clásico
+https://amg01024-olympusat-cineclasicoco-lgco-a8u19.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-name="XtremaTV Animal" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2af4dd316afda72cb7c982a399289623.webp" group-title="Dcoumental",XtremaTV Animal
+https://stmv6.voxtvhd.com.br/xtremaanimal/xtremaanimal/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Terror" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ-Qe5e6qGJ7yGDYZCs3BJHtBEwHlbPDSoyw&s" group-title="Peliculas",Cine Terror
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8d180092e97a5e107638d3/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27e001-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c0a34186-d9cb-4907-882c-bf61e4d59e0f
+#EXTINF:-1 tvg-name="Horror TV" tvg-logo="https://hellnotes.com/wp-content/uploads/2014/05/terror-tv-logo.jpg" group-title="Peliculas",Horror TV
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5dcddf1ed95e740009fef7ab/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
+#EXTINF:-1 tvg-name="PlutoTV Acción" tvg-logo="https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/thumbnail_1760802090735.jpg" group-title="Peliculas",PlutoTV Acción
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5dcb62e63d4d8f0009f36881/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=unknown&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=bfef8b40-6307-11eb-b3fa-019cb96f121b&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=787d09fb-c219-46d0-b022-07fb4d7f7395&userId=
+#EXTINF:-1 tvg-name="Xtrema TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/0b8ba4e4d62638b77f1e34a316b213e1.webp" group-title="Peliculas",Xtrema TV
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1 tvg-name="CGTN Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/CGTN_Espanol.png" group-title="Familiar",CGTN Español
+https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-name="MTV" tvg-logo="https://e7.pngegg.com/pngimages/483/443/png-clipart-mtv-television-logo-music-game-logo-text-music-video-thumbnail.png" group-title="Realities",MTV
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96d351652631e36d4331f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a02e9-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=dcbebf0b-626f-449a-85cf-4ce663af39d1
+#EXTINF:-1 tvg-name="Dios tv" tvg-logo="https://img.freepik.com/vector-premium/ilustracion-icono-logotipo-jesus-blanco-negro_9041-1762.jpg?semt=ais_incoming&w=740&q=80" group-title="Religioso",Dios TV
+https://s.emisoras.tv:8081/diostevetv/index.m3u8
+#EXTINF:-1 tvg-name="Iglesia TV" tvg-logo="https://static.vecteezy.com/system/resources/previews/023/515/041/non_2x/book-church-logo-design-icon-bible-church-logo-design-cross-and-holy-bible-logo-vector.jpg" group-title="Religioso",Iglesia TV
+http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
+#EXTINF:-1 tvg-name="Jehová TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a82c91d81f626cc0d417d5bd50250a7a.webp" group-title="Religioso",Jehová TV
+https://video.misistemareseller.com/jehovatelevision/jehovatelevision/playlist.m3u8
+#EXTINF:-1 tvg-name="FreeTV Banda" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1fd0a7cc75dbdd8108bb37c58d94ce6a.webp" group-title="Musica",FreeTV Banda
+https://amg01024-olympusat-mmcfreetv-ono-ad-kj.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-name="Hits Mexicanos Música" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/951029551eab1d4e6331addcb41c5ba0.webp" group-title="Musica",Hits Mexicanos Música
+https://e46fa4a445464f8a9150fa7d510eb85c.mediatailor.us-west-2.amazonaws.com/v1/manifest/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp/7ad7548f-cc44-4a1b-9aff-34610417fe1b/4.m3u8
